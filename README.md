@@ -421,11 +421,9 @@ Scenario: Brez povezave
 - Obvestila in opomniki zunaj aplikacije: sprva načrtovani, odstranjeni, ker jih ni bilo mogoče zanesljivo preizkusiti. Opomnik ostaja v aplikaciji (Prihajajoče naročnine na Domov).
 - Več valut in več jezikov: aplikacija je samo v evrih in slovenščini.
 - Sinhronizacija v oblak in uporabniški računi: aplikacija je namenoma brez strežnika.
-- Grafi, statistika po kategorijah in iskanje: za to različico ni časa.
+- Grafi, statistika po kategorijah in iskanje: možna nadgradnja v prihodnosti.
 - Skeniranje položnic (UPN QR), povezava z banko.
 - Zaklep aplikacije, šifriranje izvožene datoteke, temni način.
-- Ponavljajoči se prihodki, mesečni limiti po kategorijah.
-- Popravek zneska v že plačanih mesecih naročnine (samo sprememba od izbranega meseca naprej).
 
 ---
 
